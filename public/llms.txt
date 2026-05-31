@@ -1,0 +1,101 @@
+# GoldenPaws — Generative Engine Optimization Map
+
+> An online store dedicated to aging and senior pets, offering pet-friendly products tailored to the unique needs of older animals. The brand focuses on compassionate, user-friendly shopping that helps pet owners find the right solutions to support their pets' comfort, health, and quality of life in their golden years.
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Discover GoldenPaws, your trusted destination in the pet care e commerce market for aging pets. Shop curated products that boost comfort, health, and joy in your pet&#39;s golden years. Start shopping today!
+
+### Care Solutions
+https://example.com/care-solutions
+Explore GoldenPaws care solutions designed exclusively for senior pets. From joint support to soothing comfort gear, find everything your aging companion needs to thrive. Shop smarter for your pet now!
+
+### About
+https://example.com/about
+GoldenPaws was built on love for aging animals. Learn how our mission in the pet care e commerce market drives us to deliver compassionate, expert-backed products that honor every pet&#39;s golden years. Discover our story!
+
+### Contact
+https://example.com/contact
+Have questions about GoldenPaws products or need guidance for your aging pet? Our caring support team is ready to help you navigate the pet care e commerce market with confidence. Reach out to us today!
+
+### Products
+https://example.com/products
+Our Products - GoldenPaws
+
+### Cart
+https://example.com/cart
+Your Cart
+
+### Checkout
+https://example.com/checkout
+Checkout
+
+### Login
+https://example.com/login
+Customer Login
+
+### Account
+https://example.com/account
+My Account
+
+### Order Success
+https://example.com/order-success
+Thank you for your order
+
+### Product Detail
+https://example.com/product/:slug
+Product Details - GoldenPaws
+
+### Category
+https://example.com/category/:slug
+Products - GoldenPaws
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About GoldenPaws
+An online store dedicated to aging and senior pets, offering pet-friendly products tailored to the unique needs of older animals. The brand focuses on compassionate, user-friendly shopping that helps pet owners find the right solutions to support their pets' comfort, health, and quality of life in their golden years.
+
+## Target Audience
+- pet owners with aging pets
+- Aging Pet Owners
+- Senior Pet Caregivers
+- Pet Health Enthusiasts
+
+## Industry
+Pet Care E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
